@@ -1,0 +1,26 @@
+REPLACE EACH XXX WITH YOUR ANSWER.
+LEAVE EVERYTHING ELSE THE SAME.
+
+Question 1:
+- The only requirement is to add your cleaned "employee_clean.csv" file to your repo
+
+Question 2:
+- Add your "clean_weather.csv" file to your repo
+- Questions:
+a. 6634
+b. 265.6421465179379
+c. 52.333333333333336
+d. 2/29/2006
+e. 9999.0
+f. 7
+
+Question 3:
+- Add your "TB2022_clean.csv" file to your repo 
+- Questions:
+a. 1106.464176362523
+b. 1150.1275449101797
+c. m/25-34
+d. m/25-34
+
+Question 4:
+- The only requirement is to add your cleaned "uscities.csv" file to your repo

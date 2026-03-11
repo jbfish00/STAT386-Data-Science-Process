@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+*.pyo
+.env
+*.egg-info/
+.DS_Store
+Thumbs.db
+*.log
+*.pkl
+*.h5
+# Don't commit any API keys
+*apikey*
+*api_key*
+*secret*

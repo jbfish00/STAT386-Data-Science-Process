@@ -1,0 +1,15 @@
+.DS_Store
+
+__pycache__/
+*.py[cod]
+*$py.class
+
+.ipynb_checkpoints
+
+flights.csv
+planes.csv
+weather.csv
+airlines.csv
+Flights/
+data-info.pdf
+data-info.md

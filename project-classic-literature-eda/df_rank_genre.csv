@@ -1,0 +1,501 @@
+Title,Author,Rank,Genre
+Don Quixote,Miguel de Cervantes,1,action
+Alice's Adventures in Wonderland,Lewis Carroll,2,fantasy
+The Adventures of Huckleberry Finn,Mark Twain,3,action
+The Adventures of Tom Sawyer,Mark Twain,4,action
+Treasure Island,Robert Louis Stevenson,5,action
+Pride and Prejudice,Jane Austen,6,romance
+Wuthering Heights,Emily Brontë,7,gen_fiction
+Jane Eyre,Charlotte Brontë,8,romance
+Moby Dick,Herman Melville,9,gen_fiction
+The Scarlet Letter,Nathaniel Hawthorne,10,gen_fiction
+Gulliver's Travels,Jonathan Swift,11,fantasy
+The Pilgrim's Progress,John Bunyan,12,allegories
+A Christmas Carol,Charles Dickens,13,gen_fiction
+David Copperfield,Charles Dickens,14,bildung
+A Tale of Two Cities,Charles Dickens,15,history
+Little Women,Louisa May Alcott,16,gen_fiction
+Great Expectations,Charles Dickens,17,bildung
+"The Hobbit, or, There and Back Again",J.R.R. Tolkien,18,fantasy
+"Frankenstein, or, the Modern Prometheus",Mary Shelley,19,horror
+Oliver Twist,Charles Dickens,20,bildung
+Uncle Tom's Cabin,Harriet Beecher Stowe,21,political
+Crime and Punishment,Fyodor Dostoyevsky,22,gen_fiction
+Madame Bovary: Patterns of Provincial life,Gustave Flaubert,23,gen_fiction
+The Return of the King,J.R.R. Tolkien,24,fantasy
+Dracula,Bram Stoker,25,gen_fiction
+The Three Musketeers,Alexandre Dumas,26,history
+Brave New World,Aldous Huxley,27,gen_fiction
+War and Peace,Leo Tolstoy,28,history
+To Kill a Mockingbird,Harper Lee,29,gen_fiction
+The Wizard of Oz,L. Frank Baum,30,fantasy
+Les Misérables,Victor Hugo,31,gen_fiction
+The Secret Garden,Frances Hodgson Burnett,32,gen_fiction
+Animal Farm,George Orwell,33,political
+The Great Gatsby,F. Scott Fitzgerald,34,gen_fiction
+The Little Prince,Antoine de Saint-Exupéry,35,gen_fiction
+The Call of the Wild,Jack London,36,action
+"20,000 Leagues Under the Sea",Jules Verne,37,scifi
+Anna Karenina,Leo Tolstoy,38,romance
+The Wind in the Willows,Kenneth Grahame,39,fantasy
+The Picture of Dorian Gray,Oscar Wilde,40,gen_fiction
+The Grapes of Wrath,John Steinbeck,41,gen_fiction
+Sense and Sensibility,Jane Austen,42,romance
+The Last of the Mohicans,James Fenimore Cooper,43,history
+Tess of the d'Urbervilles,Thomas Hardy,44,gen_fiction
+Harry Potter and the Sorcerer's Stone,J.K. Rowling,45,fantasy
+Heidi,Johanna Spyri,46,gen_fiction
+Ulysses,James Joyce,47,gen_fiction
+The Complete Sherlock Holmes,Arthur Conan Doyle,48,mystery
+The Count of Monte Cristo,Alexandre Dumas,49,history
+The Old Man and the Sea,Ernest Hemingway,50,allegories
+"The Lion, the Witch, and the Wardrobe",C.S. Lewis,51,fantasy
+The Hunchback of Notre Dame,Victor Hugo,52,history
+Pinocchio,Carlo Collodi,53,gen_fiction
+One Hundred Years of Solitude,Gabriel García Márquez,54,gen_fiction
+Ivanhoe,Walter Scott,55,history
+The Red Badge of Courage,Stephen Crane,56,history
+Anne of Green Gables,L.M. Montgomery,57,gen_fiction
+Black Beauty,Anna Sewell,58,gen_fiction
+Peter Pan,J.M. Barrie,59,fantasy
+A Farewell to Arms,Ernest Hemingway,60,war
+The House of the Seven Gables,Nathaniel Hawthorne,61,gen_fiction
+Lord of the Flies,William Golding,62,gen_fiction
+The Prince and the Pauper,Mark Twain,63,history
+A Portrait of the Artist as a Young Man,James Joyce,64,bildung
+Lord Jim,Joseph Conrad,65,gen_fiction
+Harry Potter and the Chamber of Secrets,J.K. Rowling,66,fantasy
+The Red & the Black,Stendhal,67,bildung
+The Stranger,Albert Camus,68,gen_fiction
+The Trial,Franz Kafka,69,allegories
+Lady Chatterley's Lover,D.H. Lawrence,70,gen_fiction
+Kidnapped: The Adventures of David Balfour,Robert Louis Stevenson,71,history
+The Catcher in the Rye,J.D. Salinger,72,bildung
+Fahrenheit 451,Ray Bradbury,73,scifi
+A Journey to the Center of the Earth,Jules Verne,74,scifi
+Vanity Fair,William Makepeace Thackeray,75,gen_fiction
+All Quiet on the Western Front,Erich Maria Remarque,76,war
+Gone with the Wind,Margaret Mitchell,77,history
+My Ántonia,Willa Cather,78,gen_fiction
+Of Mice and Men,John Steinbeck,79,gen_fiction
+The Vicar of Wakefield,Oliver Goldsmith,80,gen_fiction
+A Connecticut Yankee in King Arthur's Court,Mark Twain,81,fantasy
+White Fang,Jack London,82,action
+Fathers and Sons,Ivan Sergeevich Turgenev,83,gen_fiction
+Doctor Zhivago,Boris Leonidovich Pasternak,84,history
+The Decameron,Giovanni Boccaccio,85,gen_fiction
+Nineteen Eighty-Four,George Orwell,86,political
+The Jungle,Upton Sinclair,87,political
+The Da Vinci Code,Dan Brown,88,mystery
+Persuasion,Jane Austen,89,romance
+Mansfield Park,Jane Austen,90,romance
+Candide,Voltaire,91,gen_fiction
+For Whom the Bell Tolls,Ernest Hemingway,92,war
+Far from the Madding Crowd,Thomas Hardy,93,romance
+The Fellowship of the Ring,J.R.R. Tolkien,94,fantasy
+The Return of the Native,Thomas Hardy,95,romance
+Sons and Lovers,D.H. Lawrence,96,gen_fiction
+Charlotte's Web,E.B. White,97,fantasy
+The Swiss Family Robinson,Johann David Wyss,98,gen_fiction
+Bleak House,Charles Dickens,99,gen_fiction
+Père Goriot,Honoré de Balzac,100,bildung
+Utopia,Thomas More,101,gen_fiction
+"The History of Tom Jones, a Foundling",Henry Fielding,102,gen_fiction
+Harry Potter and the Prisoner of Azkaban,J.K. Rowling,103,fantasy
+Kim,Rudyard Kipling,104,action
+The Sound and the Fury,William Faulkner,105,gen_fiction
+Harry Potter and the Goblet of Fire,J.K. Rowling,106,fantasy
+The Mill on the Floss,George Eliot,107,gen_fiction
+A Wrinkle in Time,Madeleine L'Engle,108,scifi
+The Hound of the Baskervilles,Arthur Conan Doyle,109,mystery
+The Two Towers,J.R.R. Tolkien,110,fantasy
+The War of the Worlds,H.G. Wells,111,scifi
+Middlemarch,George Eliot,112,gen_fiction
+The Age of Innocence,Edith Wharton,113,gen_fiction
+The Color Purple,Alice Walker,114,gen_fiction
+Northanger Abbey,Jane Austen,115,romance
+East of Eden,John Steinbeck,116,gen_fiction
+On the Road,Jack Kerouac,117,autobio
+Catch-22,Joseph Heller,118,war
+Around the World in Eighty Days,Jules Verne,119,action
+Hard Times,Charles Dickens,120,gen_fiction
+Beloved,Toni Morrison,121,history
+Mrs. Dalloway,Virginia Woolf,122,gen_fiction
+To the Lighthouse,Virginia Woolf,123,gen_fiction
+The Magician's Nephew,C.S. Lewis,124,fantasy
+Harry Potter and the Order of the Phoenix,J.K. Rowling,125,fantasy
+The Sun Also Rises,Ernest Hemingway,126,history
+The Good Earth,Pearl S. Buck,127,gen_fiction
+Silas Marner,George Eliot,128,gen_fiction
+Love in the Time of Cholera,Gabriel García Márquez,129,romance
+Rebecca,Daphne Du Maurier,130,romance
+Jude the Obscure,Thomas Hardy,131,gen_fiction
+Twilight,Stephenie Meyer,132,romance
+A Passage to India,E.M. Forster,133,political
+The Plague,Albert Camus,134,gen_fiction
+Nicholas Nickleby,Charles Dickens,135,bildung
+The Pearl,John Steinbeck,136,gen_fiction
+Ethan Frome,Edith Wharton,137,gen_fiction
+The Tale of Genji,Murasaki Shikibu,138,gen_fiction
+The Giver,Lois Lowry,139,scifi
+The Alchemist,Paulo Coelho,140,gen_fiction
+The Strange Case of Dr. Jekyll and Mr. Hyde,Robert Louis Stevenson,141,gen_fiction
+Robinson Crusoe,Daniel Defoe,142,action
+Tender is the Night,F. Scott Fitzgerald,143,gen_fiction
+The Idiot,Fyodor Dostoyevsky,144,history
+Hatchet,Gary Paulsen,145,action
+The Kite Runner,Khaled Hosseini,146,bildung
+One Flew Over the Cuckoo's Nest,Ken Kesey,147,gen_fiction
+The Portrait of a Lady,Henry James,148,gen_fiction
+The Outsiders,S.E. Hinton,149,gen_fiction
+Ben-Hur,Lew Wallace,150,history
+The Mayor of Casterbridge,Thomas Hardy,151,gen_fiction
+"Cry, The Beloved Country",Alan Paton,152,political
+The Last Battle,C.S. Lewis,153,fantasy
+Captains Courageous,Rudyard Kipling,154,bildung
+The Castle,Franz Kafka,155,allegories
+The Metamorphosis,Franz Kafka,156,gen_fiction
+The Magic Mountain (Der Zauberberg),Thomas Mann,157,bildung
+James and the Giant Peach,Roald Dahl,158,gen_fiction
+The Horse and His Boy,C.S. Lewis,159,fantasy
+Angels & Demons,Dan Brown,160,thrillers
+The Voyage of the Dawn Treader,C.S. Lewis,161,fantasy
+The Bell Jar,Sylvia Plath,162,gen_fiction
+Women in Love,D.H. Lawrence,163,gen_fiction
+The Yearling,Marjorie Kinnan Rawlings,164,gen_fiction
+O Pioneers!,Willa Cather,165,gen_fiction
+The Handmaid's Tale,Margaret Atwood,166,gen_fiction
+The Moonstone,Wilkie Collins,167,mystery
+The Old Curiosity Shop,Charles Dickens,168,gen_fiction
+Little Dorrit,Charles Dickens,169,gen_fiction
+Prince Caspian: The Return to Narnia,C.S. Lewis,170,fantasy
+Sister Carrie,Theodore Dreiser,171,gen_fiction
+The Silver Chair,C.S. Lewis,172,fantasy
+The Hunger Games,Suzanne Collins,173,scifi
+This Side of Paradise,F. Scott Fitzgerald,174,bildung
+Eugénie Grandet,Honoré de Balzac,175,allegories
+Of Human Bondage,W. Somerset Maugham,176,bildung
+Dream of the Red Chamber,Cao Xueqin,177,gen_fiction
+Life of Pi,Yann Martel,178,gen_fiction
+Harry Potter and the Deathly Hallows,J.K. Rowling,179,fantasy
+Invisible Man,Ralph Ellison,180,gen_fiction
+Steppenwolf,Hermann Hesse,181,gen_fiction
+The Sorrows of Young Werther,Johann Wolfgang von Goethe,182,autobio
+Bridge to Terabithia,Katherine Paterson,183,fantasy
+The Invisible Man,H.G. Wells,184,gen_fiction
+Holes,Louis Sachar,185,gen_fiction
+Siddhartha,Hermann Hesse,186,gen_fiction
+A Tree Grows in Brooklyn,Betty Smith,187,gen_fiction
+"Through the Looking-Glass, and What Alice Found There",Lewis Carroll,188,fantasy
+In Cold Blood,Truman Capote,189,gen_fiction
+The House of the Spirits,Isabel Allende,190,gen_fiction
+Adam Bede,George Eliot,191,romance
+The Betrothed,Alessandro Manzoni,192,history
+The Book Thief,Markus Zusak,193,history
+Their Eyes Were Watching God,Zora Neale Hurston,194,gen_fiction
+One Day in the Life of Ivan Denisovich,Aleksandr Isaevich Solzhenitsyn,195,gen_fiction
+The Sea Wolf,Jack London,196,gen_fiction
+Catching Fire,Suzanne Collins,197,scifi
+"Roll of Thunder, Hear My Cry",Mildred D. Taylor,198,history
+Death Comes for the Archbishop,Willa Cather,199,history
+The House of Mirth,Edith Wharton,200,gen_fiction
+Light in August,William Faulkner,201,gen_fiction
+The Pickwick Papers,Charles Dickens,202,gen_fiction
+Remembrance of Things Past,Marcel Proust,203,autobio
+Barchester Towers and the Warden,Anthony Trollope,204,gen_fiction
+The Bridge of San Luis Rey,Thornton Wilder,205,history
+The Help,Kathryn Stockett,206,history
+Murder on the Orient Express,Agatha Christie,207,mystery
+The Lovely Bones,Alice Sebold,208,gen_fiction
+The Appeal,John Grisham,209,gen_fiction
+Dombey And Son,Charles Dickens,210,gen_fiction
+Slaughterhouse-Five,Kurt Vonnegut,211,scifi
+An American Tragedy,Theodore Dreiser,212,romance
+The Bluest Eye,Toni Morrison,213,bildung
+Little House In the Big Woods,Laura Ingalls Wilder,214,history
+Pippi Longstocking,Astrid Lindgren,215,gen_fiction
+Germinal,Émile Zola,216,political
+The Heart Is a Lonely Hunter,Carson McCullers,217,gen_fiction
+The Woman In White,Wilkie Collins,218,gen_fiction
+"Absalom, Absalom!",William Faulkner,219,gen_fiction
+A Painted House,John Grisham,220,gen_fiction
+The Girl With the Dragon Tattoo,Stieg Larsson,221,thrillers
+A Room With a View,E.M. Forster,222,gen_fiction
+Watership Down,Richard Adams,223,allegories
+Memoirs of a Geisha,Arthur Golden,224,history
+Our Mutual Friend,Charles Dickens,225,romance
+Babbitt,Sinclair Lewis,226,gen_fiction
+The Red Pony,John Steinbeck,227,bildung
+All the King's Men,Robert Penn Warren,228,political
+Things Fall Apart,Chinua Achebe,229,history
+Lorna Doone,R.D. Blackmore,230,history
+Johnny Tremain,Esther Forbes,231,history
+Anne of Avonlea,L.M. Montgomery,232,gen_fiction
+Tuck Everlasting,Natalie Babbitt,233,fantasy
+The BFG,Roald Dahl,234,gen_fiction
+Cannery Row,John Steinbeck,235,romance
+The Joy Luck Club,Amy Tan,236,gen_fiction
+The Silmarillion,J.R.R. Tolkien,237,fantasy
+Roots,Alex Haley,238,gen_fiction
+Little House on the Prairie,Laura Ingalls Wilder,239,autobio
+Native Son,Richard Wright,240,gen_fiction
+Stuart Little,E.B. White,241,action
+Cross Fire,James Patterson,242,gen_fiction
+The Power and the Glory,Graham Greene,243,mystery
+A Clockwork Orange,Anthony Burgess,244,scifi
+The Phantom of the Opera,Gaston Leroux,245,horror
+The Martian Chronicles,Ray Bradbury,246,scifi
+The Road,Cormac McCarthy,247,gen_fiction
+The Way of All Flesh,Samuel Butler,248,gen_fiction
+Diary of a Wimpy Kid: The Long Haul,Jeff Kinney,249,gen_fiction
+Villette,Charlotte Brontë,250,gen_fiction
+The Curious Incident of the Dog In the Night-Time,Mark Haddon,251,mystery
+The Mysterious Island,Jules Verne,252,scifi
+Song of Solomon,Toni Morrison,253,gen_fiction
+Nana,Émile Zola,254,gen_fiction
+Quo Vadis,Henryk Sienkiewicz,255,history
+Main Street,Sinclair Lewis,256,gen_fiction
+Matilda,Roald Dahl,257,gen_fiction
+Lolita,Vladimir Vladimirovich Nabokov,258,romance
+Paper Towns,John Green,259,bildung
+Sounder,William H. Armstrong,260,gen_fiction
+"Are You There God? It's Me, Margaret",Judy Blume,261,gen_fiction
+The Notebook,Nicholas Sparks,262,romance
+From the Mixed-Up Files of Mrs. Basil E. Frankweiler,E.L. Konigsburg,263,gen_fiction
+Atlas Shrugged,Ayn Rand,264,scifi
+The Fountainhead,Ayn Rand,265,gen_fiction
+Number the Stars,Lois Lowry,266,history
+The Firm,John Grisham,267,gen_fiction
+Swann's Way,Marcel Proust,268,autobio
+Ender's Game,Orson Scott Card,269,scifi
+The Name of the Rose,Umberto Eco,270,history
+A Time to Kill,John Grisham,271,gen_fiction
+Water for Elephants,Sara Gruen,272,romance
+The Time Machine,H.G. Wells,273,scifi
+Eragon,Christopher Paolini,274,fantasy
+The Hitchhiker's Guide to the Galaxy,Douglas Adams,275,scifi
+Buddenbrooks,Thomas Mann,276,gen_fiction
+A Thousand Splendid Suns,Khaled Hosseini,277,gen_fiction
+The Witch of Blackbird Pond,Elizabeth George Speare,278,gen_fiction
+And Then There Were None,Agatha Christie,279,mystery
+A Separate Peace,John Knowles,280,history
+Breaking Dawn,Stephenie Meyer,281,romance
+As I Lay Dying,William Faulkner,282,gen_fiction
+The Girl Who Played With Fire,Stieg Larsson,283,thrillers
+Where the Red Fern Grows,Wilson Rawls,284,bildung
+Le Morte D'Arthur,Thomas Malory,285,gen_fiction
+Mockingjay,Suzanne Collins,286,scifi
+The Pillars of the Earth,Ken Follett,287,history
+Persian Letters,Montesquieu,288,gen_fiction
+The Client,John Grisham,289,gen_fiction
+Sula,Toni Morrison,290,gen_fiction
+Tales of a Fourth Grade Nothing,Judy Blume,291,gen_fiction
+The Merry Adventures of Robin Hood of Great Renown In Nottinghamshire,Howard Pyle,292,gen_fiction
+Tortilla Flat,John Steinbeck,293,gen_fiction
+"Look Homeward, Angel",Thomas Wolfe,294,gen_fiction
+The Mystery of Edwin Drood,Charles Dickens,295,gen_fiction
+Brideshead Revisited,Evelyn Waugh,296,gen_fiction
+The Pelican Brief,John Grisham,297,mystery
+Atonement,Ian McEwan,298,gen_fiction
+Washington Square,Henry James,299,gen_fiction
+Like Water for Chocolate,Laura Esquivel,300,romance
+The Golden Compass,Philip Pullman,301,gen_fiction
+The Secret Life of Bees,Sue Monk Kidd,302,gen_fiction
+The Fault In Our Stars,John Green,303,romance
+Nostromo,Joseph Conrad,304,political
+Finnegans Wake,James Joyce,305,gen_fiction
+The Brethren,John Grisham,306,thrillers
+Coraline,Neil Gaiman,307,gen_fiction
+Heart of Darkness,Joseph Conrad,308,gen_fiction
+On the Banks of Plum Creek,Laura Ingalls Wilder,309,autobio
+Rebecca of Sunnybrook Farm,Kate Douglas Smith Wiggin,310,gen_fiction
+The Ambassadors,Henry James,311,gen_fiction
+The Secret Agent,Joseph Conrad,312,political
+The House on Mango Street,Sandra Cisneros,313,bildung
+Go Tell It on the Mountain,James Baldwin,314,bildung
+The Testament,John Grisham,315,thrillers
+The Clan of the Cave Bear,Jean M. Auel,316,history
+Cranford,Elizabeth Cleghorn Gaskell,317,gen_fiction
+Because of Winn-Dixie,Kate DiCamillo,318,gen_fiction
+My Side of the Mountain,Jean Craighead George,319,gen_fiction
+The Runaway Jury,John Grisham,320,thrillers
+The Mouse and the Motorcycle,Beverly Cleary,321,gen_fiction
+The Lost Symbol,Dan Brown,322,thrillers
+The Forsyte Saga,John Galsworthy,323,gen_fiction
+Gone Girl,Gillian Flynn,324,thrillers
+The Lightning Thief,Rick Riordan,325,fantasy
+The Last Days of Pompeii,Edward Bulwer Lytton,326,history
+The Reader,Bernhard Schlink,327,gen_fiction
+Caddie Woodlawn,Carol Ryrie Brink,328,gen_fiction
+The Tale of Despereaux,Kate DiCamillo,329,gen_fiction
+The Girl Who Kicked the Hornet's Nest,Stieg Larsson,330,thrillers
+Dear Mr. Henshaw,Beverly Cleary,331,gen_fiction
+The Killer Angels,Michael Shaara,332,history
+Chronicle of a Death Foretold,Gabriel García Márquez,333,gen_fiction
+The Five People You Meet In Heaven,Mitch Albom,334,gen_fiction
+The Master and Margarita,Mikhail Bulgakov,335,political
+"Winesburg, Ohio",Sherwood Anderson,336,gen_fiction
+"""P"" Is for Peril",Sue Grafton,337,mystery
+My Sister's Keeper,Jodi Picoult,338,gen_fiction
+Barnaby Rudge,Charles Dickens,339,political
+Howards End,E.M. Forster,340,gen_fiction
+The Broker,John Grisham,341,thrillers
+The Camel Club,David Baldacci,342,political
+The Rainbow,D.H. Lawrence,343,gen_fiction
+The Man In the Iron Mask,Alexandre Dumas,344,history
+Mary Poppins,P.L. Travers,345,fantasy
+Artemis Fowl,Eoin Colfer,346,fantasy
+Dear John,Nicholas Sparks,347,romance
+Cold Mountain,Charles Frazier,348,romance
+Flowers for Algernon,Daniel Keyes,349,gen_fiction
+The Dark Is Rising,Susan Cooper,350,fantasy
+Resurrection,Leo Tolstoy,351,gen_fiction
+Fearless Fourteen,Janet Evanovich,352,mystery
+A Sentimental Journey Through France and Italy,Laurence Sterne,353,gen_fiction
+The King of Torts,John Grisham,354,thrillers
+The Graveyard Book,Neil Gaiman,355,gen_fiction
+The Quiet American,Graham Greene,356,political
+The Chamber,John Grisham,357,gen_fiction
+The English Patient,Michael Ondaatje,358,history
+Snow Falling on Cedars,David Guterson,359,gen_fiction
+The Long Winter,Laura Ingalls Wilder,360,autobio
+"Sarah, Plain and Tall",Patricia MacLachlan,361,gen_fiction
+Cross Country,James Patterson,362,thrillers
+The Spy Who Came In from the Cold,John Le Carré,363,gen_fiction
+A Game of Thrones,George R.R. Martin,364,fantasy
+The Thorn Birds,Colleen McCullough,365,gen_fiction
+Old Yeller,Fred Gipson,366,bildung
+"Ramona Quimby, Age 8",Beverly Cleary,367,gen_fiction
+Death In Venice,Thomas Mann,368,gen_fiction
+By the Shores of Silver Lake,Laura Ingalls Wilder,369,autobio
+Inferno,Dan Brown,370,thrillers
+Schindler's List,Thomas Keneally,371,gen_fiction
+Jonathan Livingston Seagull,Richard Bach,372,allegories
+The Stand,Stephen King,373,horror
+The Last Juror,John Grisham,374,thrillers
+Shiloh,Phyllis Reynolds Naylor,375,gen_fiction
+Girl With a Pearl Earring,Tracy Chevalier,376,gen_fiction
+The Murder of Roger Ackroyd,Agatha Christie,377,mystery
+It,Stephen King,378,horror
+The Rainmaker,John Grisham,379,gen_fiction
+The Poisonwood Bible,Barbara Kingsolver,380,gen_fiction
+The Indian in the Cupboard,Lynne Reid Banks,381,fantasy
+The Maltese Falcon,Dashiell Hammett,382,mystery
+The Warden,Anthony Trollope,383,gen_fiction
+The Summons,John Grisham,384,thrillers
+Encyclopedia Brown: Boy Detective,Donald J.  Sobol,385,mystery
+The Time Traveler's Wife,Audrey Niffenegger,386,gen_fiction
+The Incredible Journey,Sheila Burnford,387,action
+Daughter of Fortune,Isabel Allende,388,romance
+Shirley,Charlotte Brontë,389,history
+"Bud, Not Buddy",Christopher Paul Curtis,390,history
+The Horse Whisperer,Nicholas Evans,391,gen_fiction
+The Street Lawyer,John Grisham,392,thrillers
+Nausea,Jean-Paul Sartre,393,gen_fiction
+To Have and Have Not,Ernest Hemingway,394,action
+The Bridges of Madison County,Robert James Waller,395,romance
+Anne of the Island,L.M. Montgomery,396,gen_fiction
+The Winter of Our Discontent,John Steinbeck,397,gen_fiction
+The Shining,Stephen King,398,horror
+The Tenant of Wildfell Hall,Anne Brontë,399,gen_fiction
+First Family,David Baldacci,400,thrillers
+The Partner,John Grisham,401,thrillers
+The Girl on the Train,Paula Hawkins,402,gen_fiction
+The Black Arrow: A Tale of the Two Roses,Robert Louis Stevenson,403,history
+The Rise of Silas Lapham,William Dea Howells,404,gen_fiction
+The Choice,Nicholas Sparks,405,romance
+The Virginian: A Horseman of the Plains,Owen Wister,406,gen_fiction
+A Walk to Remember,Nicholas Sparks,407,romance
+The Maze Runner,James Dashner,408,scifi
+The Westing Game,Ellen Raskin,409,mystery
+Misty of Chincoteague,Marguerite Henry,410,gen_fiction
+Diary of a Wimpy Kid: The Last Straw,Jeff Kinney,411,gen_fiction
+King Solomon's Mines,H. Rider Haggard,412,action
+The Princess of Cleves,Madame de (Marie-Madeleine Pioche de La Vergne) La Fayett,413,gen_fiction
+Jacob Have I Loved,Katherine Paterson,414,gen_fiction
+Mrs. Frisby and the Rats of NIMH,Robert C. O'Brien,415,fantasy
+Misery,Stephen King,416,horror
+The Cider House Rules,John Irving,417,bildung
+King of the Wind,Marguerite Henry,418,history
+The Once and Future King,T. H. White,419,fantasy
+The Witches,Roald Dahl,420,gen_fiction
+The Subtle Knife,Philip Pullman,421,fantasy
+When You Reach Me,Rebecca Stead,422,gen_fiction
+Carrie,Stephen King,423,horror
+The Moon and Sixpence,W. Somerset Maugham,424,gen_fiction
+The Higher Power of Lucky,Susan Patron,425,gen_fiction
+"Looking Backward, 2000-1887",Edward Bellamy,426,gen_fiction
+The Wings of the Dove,Henry James,427,romance
+The Summer of the Swans,Betsy Cromer Byars,428,gen_fiction
+Dangerous Liaisons,Choderlos de Laclos,429,gen_fiction
+Jurassic Park,Michael Crichton,430,scifi
+The Absolutely True Diary of a Part-time Indian,Sherman Alexie,431,gen_fiction
+The Grey King,Susan Cooper,432,fantasy
+The Leopard,Giuseppe Tomasi di Lampedusa,433,history
+The Mammoth Hunters,Jean M. Auel,434,history
+The Trumpet of the Swan,E.B. White,435,fantasy
+The Lucky One,Nicholas Sparks,436,romance
+These Happy Golden Years,Laura Ingalls Wilder,437,history
+Arrowsmith,Sinclair Lewis,438,gen_fiction
+Julie of the Wolves,Jean Craighead George,439,action
+The Screwtape Letters,C.S. Lewis,440,gen_fiction
+The Fall,Albert Camus,441,gen_fiction
+The No. 1 Ladies' Detective Agency,Alexander McCall Smith,442,mystery
+Worst Case,James Patterson,443,thrillers
+Lost Horizon,James Hilton,444,fantasy
+The Gunslinger,Stephen King,445,fantasy
+The Slave Dancer,Paula Fox,446,history
+Harry Potter and the Half-Blood Prince,J.K. Rowling,447,fantasy
+Inkheart,Cornelia Funke,448,fantasy
+Ramona and her Father,Beverly Cleary,449,gen_fiction
+Inkspell,Cornelia Funke,450,fantasy
+Ramona the Pest,Beverly Cleary,451,gen_fiction
+Walk Two Moons,Sharon Creech,452,bildung
+Miss Peregrine's Home for Peculiar Children,Ransom Riggs,453,gen_fiction
+The Chocolate War,Robert Cormier,454,bildung
+Sophie's Choice,William Styron,455,bildung
+Looking for Alaska,John Green,456,bildung
+Breakfast at Tiffany's,Truman Capote,457,gen_fiction
+The Razor's Edge,W. Somerset Maugham,458,bildung
+Dreamcatcher,Stephen King,459,horror
+Orlando,Virginia Woolf,460,history
+The Things they Carried,Tim O'Brien,461,gen_fiction
+Little Town on the Prairie,Laura Ingalls Wilder,462,history
+Nights in Rodanthe,Nicholas Sparks,463,romance
+The Amber Spyglass,Philip Pullman,464,fantasy
+The Miraculous Journey of Edward Tulane,Kate DiCamillo,465,gen_fiction
+Flatland,Edwin A. Abbott,466,gen_fiction
+Diary of a Wimpy Kid,Jeff  Kinney,467,gen_fiction
+The Memory Keeper's Daughter,Kim Edwards,468,gen_fiction
+The Wedding,Nicholas Sparks,469,romance
+Fried Green Tomatoes at the Whistle-Stop Cafe,Fannie Flagg,470,gen_fiction
+The Cricket in Times Square,George Selden,471,gen_fiction
+The Phantom Tollbooth,Norton Juster,472,fantasy
+Rob Roy,Walter Scott,473,history
+The Death of Ivan Ilych,Leo Tolstoy,474,gen_fiction
+Alex Cross's Trial,James Patterson,475,thrillers
+Kenilworth,Walter Scott,476,history
+The Life and Opinions of Tristram Shandy,Laurence Sterne,477,gen_fiction
+The Remains of theDay,Kazuo Ishiguro,478,history
+"M.C. Higgins, The Great",Virginia Hamilton,479,bildung
+Call It Courage,Armstrong Sperry,480,history
+Go Set a Watchman,Harper Lee,481,gen_fiction
+Bleachers,John Grisham,482,gen_fiction
+Elijah of Buxton,Christopher Paul Curtis,483,gen_fiction
+Swimsuit,James Patterson,484,mystery
+Cat's Cradle,Kurt Vonnegut,485,scifi
+The Caine Mutiny,Herman Wouk,486,gen_fiction
+The Heart of the Matter,Graham Greene,487,gen_fiction
+"Harriet, the Spy",Louise Fitzhugh,488,mystery
+Darkness at Noon,Arthur Koestler,489,history
+A Prayer for Owen Meany,John Irving,490,gen_fiction
+The God of Small Things,Arundhati Roy,491,gen_fiction
+The Associate,John Grisham,492,thrillers
+The Shack,William P. Young,493,gen_fiction
+The Naked and the Dead,Norman Mailer,494,history
+The Sea of Monsters,Rick Riordan,495,fantasy
+Stranger in a Strange Land,Robert A. Heinlein,496,scifi
+Vision in White,Nora Roberts,497,romance
+The Whipping Boy,Sid Fleischman,498,action
+Room,Emma Donoghue,499,gen_fiction
+Deception Point,Dan Brown,500,political
